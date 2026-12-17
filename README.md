@@ -50,3 +50,6 @@ They should also be aware of the websites they have visited and logged into usin
 The full analysis has some limitations related to the tools used and the author's limited knowledge.
 
 Because of that, it's important to understand what a phishing attack is.
+
+<img width="1231" height="841" alt="image" src="https://github.com/user-attachments/assets/4f4b18e3-4ad0-4144-aeda-72480ada0af4" />
+
